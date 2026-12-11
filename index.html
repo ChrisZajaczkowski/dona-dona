@@ -26,8 +26,9 @@
       <p>Contenido</p>
       <a href="#abrir">Abrir la caja</a>
       <a href="#venta">Registrar una venta</a>
+      <a href="#combos">Combos</a>
+      <a href="#cliente">Cliente</a>
       <a href="#cobrar">Cobrar</a>
-      <a href="#metodos">Métodos de pago</a>
       <a href="#efectivo">Entrada y salida</a>
       <a href="#reembolso">Reembolso</a>
       <a href="#cerrar">Cerrar la caja</a>
@@ -37,82 +38,64 @@
       <img class="banner" src="imagenes/logo.jpg" alt="Business Tec Systems">
       <h1>Punto de Venta</h1>
       <p class="manual-label"><strong>- Manual de usuario</strong></p>
-      <p>Operaciones diarias de caja para INVERSIONES OLEAJES DE COSTA RICA S.A. (Doña Dona). El procedimiento es el mismo en todas las tiendas. Las pantallas de las tiendas son del tablero de Punto de venta. Las pantallas de la venta son de Dona Truck. Los montos están en colones.</p>
+      <p>Operaciones diarias de caja para INVERSIONES OLEAJES DE COSTA RICA S.A. (Doña Dona). El mismo procedimiento vale en cualquier caja. Los montos están en colones y los precios ya incluyen el IVA.</p>
+      <p>Entre con su usuario. No use el usuario de un administrador.</p>
 
       <h2 id="abrir">Abrir la caja</h2>
-      <p>1. Abra la aplicación Punto de venta. En la tarjeta de la tienda, haga clic en ‘Nueva sesión’.</p>
-      <figure><img src="imagenes/01-nueva.jpg" alt="Flecha sobre el botón Nueva sesión de Centro Comercial del Sur"></figure>
-      <p>2. Si la tarjeta muestra la caja abierta, haga clic en ‘Seguir vendiendo’.</p>
-      <figure><img src="imagenes/02-seguir.jpg" alt="Flecha sobre el botón Seguir vendiendo de Multiplaza Escazú"></figure>
-      <p>3. En Multiplaza Escazú verifique el efectivo de apertura. El sistema propone el saldo del cierre anterior. Si el monto contado es otro, escríbalo en el campo. Para armar el monto con monedas y billetes, haga clic en el icono junto al saldo. Cuando el saldo sea el correcto, haga clic en ‘Abrir sesión’.</p>
-      <p>4. En Monedas/billetes, use + y − en cada denominación. Revise el total y haga clic en ‘Confirmar’. Si el conteo es grande, es más simple escribir el total en el paso anterior.</p>
-      <p>5. En las demás tiendas el único método de pago es Datáfono. Si la pantalla no pide efectivo, continúe a la venta.</p>
+      <p>1. Abra la aplicación Punto de venta. En la tarjeta de su caja, haga clic en ‘Nueva sesión’.</p>
+      <p>2. Si la tarjeta dice ‘Seguir vendiendo’, la caja ya está abierta. Entre por ahí. No abra otra sesión.</p>
+      <figure><img src="imagenes/01-tablero.png" alt="Tablero del punto de venta con Nueva sesión y Seguir vendiendo"></figure>
+      <p>3. Si la pantalla pide el efectivo de apertura, el sistema propone el saldo del cierre anterior. Si el dinero contado es distinto, escriba el monto real. Para contarlo por monedas y billetes, pulse el icono junto al saldo, use + y −, revise el total y pulse ‘Confirmar’. Cuando el monto sea el correcto, pulse ‘Abrir sesión’.</p>
+      <p>4. Si la pantalla no pide efectivo, la caja cobra con datáfono. Pase directo a la venta.</p>
 
       <h2 id="venta">Registrar una venta</h2>
-      <p>1. Toque la foto de la categoría: Donas, Mini donas, Bebidas Frías, Bebidas Calientes, Donhelado, Otros, Temporada, Salados, Galletas, Long John o Cajas. Se abren los productos de esa categoría. Para volver a las fotos, toque el ícono de la casa en la barra de arriba. También puede buscar el producto por nombre.</p>
-      <figure><img src="imagenes/05-categorias.jpg" alt="Fotos de las categorías del punto de venta"></figure>
-      <figure><img src="imagenes/06-productos.jpg" alt="Productos de la categoría Donas"></figure>
-      <p>2. El producto queda en el pedido, con la cantidad, el precio y el impuesto.</p>
-      <figure><img src="imagenes/07-variantes.jpg" alt="Elección de variante de un producto"></figure>
-      <figure><img src="imagenes/08-linea.jpg" alt="Línea de pedido con precio e impuesto"></figure>
-      <p>3. Para cambiar la cantidad, seleccione la línea, pulse ‘Cant.’ y escriba el número. Para quitar la línea, bórrela con la tecla de retroceso. Cuando el pedido esté listo, haga clic en ‘Pago’.</p>
-      <p>4. Para un descuento, seleccione la línea, pulse ‘% de desc.’ y escriba el porcentaje. Para cambiar el precio de esa línea, use la tecla ‘Precio’.</p>
-      <figure><img src="imagenes/09-descuento.jpg" alt="Teclado del pedido con la tecla de porcentaje de descuento"></figure>
-      <p>5. Para asignar el cliente, haga clic en ‘Cliente’, búsquelo por nombre y selecciónelo. ‘Descartar’ cierra la lista sin cambiar el pedido. Use ‘Crear’ solo si el cliente no existe.</p>
-      <figure><img src="imagenes/10-cliente.jpg" alt="Búsqueda de cliente"></figure>
-      <p>6. Si el producto es un combo, indique la cantidad de cada grupo. Puede repetir una opción o mezclar varias. Confirme cuando la cantidad pedida esté completa.</p>
+      <p>1. Toque la categoría: Donas, Mini donas, Bebidas frías, Bebidas calientes, Donhelado, Otros, Temporada, Salados, Galletas, Long John o Cajas. Para volver a las categorías, toque el icono de la casa. También puede buscar el producto por nombre.</p>
+      <figure><img src="imagenes/02-categorias.png" alt="Categorías del punto de venta"></figure>
+      <figure><img src="imagenes/03-productos.png" alt="Productos de la categoría Donas"></figure>
+      <p>2. Toque el producto. Queda en el pedido con cantidad, precio e impuesto.</p>
+      <p>3. Si el producto tiene variantes, elija la cobertura u otra opción y pulse ‘Confirmar’. La X cierra la ventana y no agrega el producto.</p>
+      <figure><img src="imagenes/04-variantes.png" alt="Variantes de un producto"></figure>
+      <p>4. Para cambiar la cantidad, seleccione la línea, pulse ‘Cant.’ y escriba el número. Para un descuento, pulse ‘% de desc.’ y escriba el porcentaje. Para cambiar el precio de esa línea, pulse ‘Precio’. Para quitar una línea, selecciónela y bórrela con la tecla de retroceso.</p>
+      <figure><img src="imagenes/06-pedido.png" alt="Pedido con teclas de cantidad, descuento, precio y pago"></figure>
+
+      <h2 id="combos">Combos</h2>
+      <p>Un combo es una caja o una promoción, por ejemplo ‘Caja 6 Donas Clásicas’, ‘2 Clásicas + 2 Especiales’ o ‘Dona clásica + Café 12oz’. Están en la categoría Cajas.</p>
+      <p>1. Toque el combo. Se abre una ventana con uno o varios grupos. Cada grupo pide una cantidad. La etiqueta muestra cuántos faltan, por ejemplo 0/2 o 0/6.</p>
+      <p>2. Marque las opciones. Con + suma una unidad y con − la quita. Puede repetir la misma dona o mezclar varias, siempre que la suma sea la cantidad pedida. Use los botones de arriba para saltar de un grupo a otro.</p>
+      <p>3. Cuando todos los grupos estén completos, pulse ‘Agregar a la orden’. ‘Descartar’ cierra la ventana y no agrega el combo.</p>
+      <figure><img src="imagenes/05-combo.png" alt="Armado de un combo"></figure>
+
+      <h2 id="cliente">Cliente</h2>
+      <p>El tiquete de contado no lleva nombre de cliente. Cree o seleccione un cliente solo cuando la persona pida factura o quiera el comprobante a su nombre.</p>
+      <p>1. En el pedido, pulse ‘Cliente’. Busque por nombre y selecciónelo. ‘Descartar’ cierra la lista y deja el pedido como estaba.</p>
+      <p>2. Si no existe, pulse + y complete el nombre, el tipo de identificación, el NIF, el correo y el teléfono. La actividad económica se busca por código o por nombre, y solo si es empresa. Pulse el icono de guardar.</p>
+      <figure><img src="imagenes/07-cliente.png" alt="Formulario de cliente nuevo"></figure>
+      <figure><img src="imagenes/08-cliente-id.png" alt="NIF y tipo de identificación del cliente"></figure>
+      <p>3. Para factura electrónica, el cliente debe tener identificación y estar inscrito. Antes de cobrar, marque ‘Factura’. Si no la marca, la venta sale como tiquete electrónico. Busque el cliente antes de crear uno nuevo, para no duplicarlo.</p>
 
       <h2 id="cobrar">Cobrar</h2>
-      <p>1. Elija el método de pago. En Multiplaza Escazú es Efectivo. En las demás tiendas es Datáfono. Cada tienda muestra únicamente los métodos de esa caja.</p>
-      <p>2. Si el cliente paga en efectivo, escriba el monto recibido con el teclado. El vuelto se calcula solo.</p>
-      <p>3. Si paga con datáfono, cobre el total en la terminal y confirme el pago en la pantalla. Las teclas +1.000, +2.000 y +5.000 suman ese monto.</p>
-      <figure><img src="imagenes/11-pago.jpg" alt="Pantalla de pago con Datáfono, Factura y Validar"></figure>
-      <p>4. Si el cliente pide factura, selecciónelo antes y marque ‘Factura’.</p>
-      <p>5. Haga clic en ‘Validar’. Entregue el vuelto, si lo hay, y el recibo.</p>
-
-      <h2 id="metodos">Métodos de pago por tienda</h2>
-      <p>El botón de pago de cada caja usa el nombre configurado en esa tienda.</p>
-      <table>
-        <thead>
-          <tr><th>Tienda</th><th>Métodos en la pantalla de pago</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>Multiplaza Escazú</td><td>Efectivo</td></tr>
-          <tr><td>Multiplaza Curridabat</td><td>Datáfono</td></tr>
-          <tr><td>Centro Comercial del Sur</td><td>Datáfono</td></tr>
-          <tr><td>Lincoln Plaza</td><td>Datáfono</td></tr>
-          <tr><td>Multicentro Desmparados</td><td>Datáfono</td></tr>
-          <tr><td>Ciudad del Este</td><td>Datáfono</td></tr>
-          <tr><td>Paseo de las Flores</td><td>Datáfono</td></tr>
-          <tr><td>Oxígeno</td><td>Datáfono</td></tr>
-          <tr><td>City Mall 1</td><td>Datáfono</td></tr>
-          <tr><td>City Mall 2</td><td>Datáfono</td></tr>
-          <tr><td>Plaza Real</td><td>Datáfono</td></tr>
-          <tr><td>Plaza Rohrmoser</td><td>Datáfono</td></tr>
-          <tr><td>Parque Diversiones</td><td>Datáfono</td></tr>
-          <tr><td>Dona Truck</td><td>Datáfono</td></tr>
-        </tbody>
-      </table>
-      <p>En todas las tiendas el precio del producto ya incluye el IVA. El pedido muestra el impuesto por separado.</p>
+      <p>1. Cuando el pedido esté listo, pulse ‘Pago’ y elija el método que muestra la caja.</p>
+      <p>2. Si el método es efectivo, escriba el monto recibido. El vuelto se calcula solo. Si el método es datáfono, cobre el total en la terminal y confirme ese pago en la pantalla.</p>
+      <p>3. Si pidieron factura, el cliente ya debe estar seleccionado y ‘Factura’ marcado. Pulse ‘Validar’. Entregue el vuelto, si lo hay, y el recibo. El recibo lleva la clave numérica.</p>
 
       <h2 id="efectivo">Entrada y salida de efectivo</h2>
-      <p>Esta operación es de Multiplaza Escazú, la única caja con efectivo.</p>
-      <p>1. Abra el menú de la esquina superior derecha y haga clic en ‘Entrada/salida de efectivo’. Esa opción aparece solo en Multiplaza Escazú.</p>
-      <p>2. ‘Entrada de efectivo’ mete dinero en la caja. ‘Salida de efectivo’ lo retira, por ejemplo para llevarlo al banco. Escriba el monto y el motivo, y haga clic en ‘Confirmar’.</p>
+      <p>Use este paso solo cuando la caja maneja efectivo. Si la caja solo cobra con datáfono, no registre entradas ni salidas de dinero.</p>
+      <p>1. Abra el menú de la esquina superior derecha y pulse ‘Entrada/salida de efectivo’.</p>
+      <figure><img src="imagenes/09-menu.png" alt="Menú de la caja"></figure>
+      <p>2. ‘Entrada de efectivo’ mete dinero. ‘Salida de efectivo’ lo retira, por ejemplo para el banco. Escriba el monto y el motivo, y pulse ‘Confirmar’. ‘Descartar’ cierra la ventana y no mueve dinero.</p>
+      <figure><img src="imagenes/10-efectivo.png" alt="Entrada o salida de efectivo"></figure>
 
       <h2 id="reembolso">Reembolso</h2>
-      <p>1. En el mismo menú, haga clic en ‘Órdenes’. Cambie el filtro a ‘Pagado’ y abra la orden.</p>
-      <figure><img src="imagenes/12-menu.jpg" alt="Menú del punto de venta con Órdenes y Cerrar sesión"></figure>
-      <figure><img src="imagenes/14-ordenes.jpg" alt="Lista de órdenes"></figure>
-      <p>2. Haga clic en ‘Reembolso’. Seleccione los productos y la cantidad a devolver. El total queda en negativo. Cóbrelo con el mismo método de pago y haga clic en ‘Validar’.</p>
+      <p>1. En el mismo menú, pulse ‘Órdenes’. Filtre por ‘Pagado’ y abra la orden.</p>
+      <p>2. Pulse ‘Reembolso’, elija los productos y la cantidad. El total queda en negativo. Cóbrelo con el mismo método y pulse ‘Validar’.</p>
 
       <h2 id="cerrar">Cerrar la caja</h2>
-      <p>1. En el menú, haga clic en ‘Cerrar sesión’.</p>
-      <p>2. En Multiplaza Escazú cuente el efectivo y escríbalo en Contado, o use el icono de monedas. La diferencia debe quedar en cero.</p>
-      <p>3. En las demás tiendas Datáfono no se cuenta: muestra lo registrado en las ventas. Cuando la diferencia sea cero, haga clic en ‘Cerrar sesión’.</p>
-      <figure><img src="imagenes/16-cierre.jpg" alt="Ventana de cierre de sesión con Datáfono"></figure>
-      <p>4. Si en Multiplaza Escazú va a retirar efectivo para el banco, regístrelo antes con ‘Salida de efectivo’. Así el contado coincide con el dinero que deja en la caja.</p>
-      <p>5. ‘Descartar’ regresa a la venta y no cierra la caja. ‘Venta diaria’ abre el informe del día.</p>
+      <p>1. En el menú, pulse ‘Cerrar sesión’.</p>
+      <p>2. Si aparece Efectivo, cuente el dinero y escríbalo en Contado, o use el icono de monedas. La diferencia debe quedar en cero. Si va a llevar efectivo al banco, regístrelo antes con ‘Salida de efectivo’.</p>
+      <p>3. Si la caja solo tiene datáfono, ese método no se cuenta a mano: la pantalla muestra lo registrado en las ventas. La diferencia debe quedar en cero.</p>
+      <figure><img src="imagenes/11-cierre.png" alt="Cierre de la sesión"></figure>
+      <p>4. Pulse ‘Cerrar sesión’ cuando la diferencia esté en cero. ‘Descartar’ regresa a la venta y deja la caja abierta. ‘Venta diaria’ abre el informe del día, sin cerrar la sesión.</p>
+      <p>No cierre la sesión de otra persona ni deje la caja abierta al terminar el turno.</p>
     </article>
   </div>
 </body>
